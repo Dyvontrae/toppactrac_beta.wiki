@@ -1,0 +1,1 @@
+The creation of this platform will allow for the inserted Tablaeu Public data visualization of our collected data on the campaign contributions of San Antonio local, city, and county details. This is our first iteration, with the goal in mind to allow people an always ready display of this information in real-time. 
